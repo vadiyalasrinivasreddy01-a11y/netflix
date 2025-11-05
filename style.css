@@ -1,0 +1,223 @@
+header {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: rgba(0, 0, 0, 0.6) url(https://assets.nflxext.com/ffe/siteui/vlv3/9ba9f0e2-b246-47f4-bd1f-3e84c23a5db8/web/IN-en-20251020-TRIFECTA-perspective_d6da84e9-6145-4b1e-bb51-e402c966a045_medium.jpg);
+    background-blend-mode: darken;
+    width: 100%;
+    height: 100vh;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+.logo {
+
+    width: 12%;
+}
+
+.btn {
+    padding: 8px 15px;
+    color: #fff;
+    background-color: red;
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav {
+    padding-top: 5px;
+    padding-left: 2vw;
+    padding-right: 5vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+select {
+    margin-left: 70%;
+    padding: 8px;
+}
+
+.content {
+    color: #fff;
+    position: absolute;
+    margin-top: 150px;
+    margin-left: 35%;
+}
+
+.content {
+    h1 {
+        font-size: 60px;
+    }
+}
+
+.content {
+    p {
+        margin-left: 12%;
+        font-size: 22px;
+        margin-top: 2px;
+    }
+}
+
+.mail {
+    width: 400px;
+    height: fit-content;
+    align-items: center;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 420px;
+    margin-left: 580px;
+
+}
+
+.mail input {
+    outline: none;
+    border: none;
+    padding: 12px 10px;
+    size: 1em;
+
+}
+
+.mail a {
+    height: fit-content;
+    background-color: #e50914;
+    color: #fff;
+    padding: 18px 18px 12px;
+    text-decoration: none;
+}
+
+.container {
+    margin: 90px;
+    /* background-color: purple; */
+    height: 200px;
+    max-width: 700px;
+    width: 100%;
+    margin-top: 50px;
+    margin-bottom: 300px;
+    margin-left: 12vw;
+    margin-right: 20vw;
+}
+
+.section-title {
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin-top: 200px;
+    color: white;
+
+}
+
+.slider {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin-top: 0;
+
+
+}
+
+.slider::-webkit-scrollbar {
+    display: none;
+}
+
+.card {
+    position: relative;
+    flex: 0 0 auto;
+    width: 200px;
+    height: 300px;
+    scroll-snap-align: start;
+    border-radius: 8px;
+    overflow: visible;
+    padding: 15px 10px;
+    transition: transform 0.3s ease, box-shadow ease;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0px 10px 20px rgb((225), 225, 225, 0.2);
+}
+
+.number {
+    position: absolute;
+    bottom: 10px;
+    left: -15px;
+    font-size: 70px;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    font-weight: bold;
+}
+
+
+.cards {
+    display: flex;
+
+    margin: auto;
+    max-width: 70%;
+    gap: 30px;
+    margin-top: 400px;
+    color: white;
+
+
+
+}
+
+.cards>div {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    box-shadow: 2px 2px 20px gray;
+    border-radius: 10px;
+}
+
+.cards>div>p {
+    width: 200px;
+}
+
+.que {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.que>div {
+    display: flex;
+    border: 1px solid black;
+    width: 800px;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: blueviolet, gray, yellowgreen;
+    color: white;
+}
+
+.que>div:hover {
+    background-color: rgb(87, 84, 84);
+}
+
+.que>div>h2 {
+    margin-left: 17px;
+}
+
+.que>div>img {
+
+    margin-right: 17px;
+}
